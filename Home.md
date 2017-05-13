@@ -1,4 +1,5 @@
 Introdução
+
 À esta altura do campeonato é provável que você já tenha ouvido falar da nova versão deste famoso framework para criação de aplicações móveis híbridas. O Ionic 2 acaba de chegar em seu Release Candidate e, com ele, trás uma série de recursos e otimizações de código, além de um considerável ganho de performance! Muito desse mérito se deve ao Angular (como é chamada a nova versão do framework, que deixa para trás o “JS” ao final do nome) que chega – finalmente – na sua versão estável, provando que não está para brincadeiras.
 
 Depois de passar por várias mudanças e quebras de código à cada novo release, o Ionic 2 agora atinge a maturidade e se torna um competidor ainda mais forte do modelo de desenvolvimento tradicional (nativo). No entanto, se você já está familiarizado com o Ionic 1, a mudança nos conceitos pode lhe soar um tanto quanto desagradáveis à primeira vista. Mas uma vez que você entende como as peças se encaixam, vai perceber que criar aplicações móveis com o framework tornou-se uma atividade ainda mais simples e recompensadora.
@@ -972,3 +973,5 @@ Incluir recurso de navegação entre telas (deixei o NavController lá de propó
 Oferecer opção de alterar url para exibir resultados de um determinado subreddit;
 Considerar cenários onde o usuário pode perder a conexão com a internet;
 Opção de utilizar algum recurso nativo do smartphone (ex: Câmera).
+
+fonte de estudo: https://tableless.com.br/criando-uma-aplicacao-movel-com-ionic-2-e-angular-2-em-dez-passos/
